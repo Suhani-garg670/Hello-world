@@ -21,7 +21,7 @@
 - Areas of interest: Web Dev, AI/ML, Open Source
 
 ## Get in touch
-- LinkedIn: https://www.linkedin.com/in/
+- LinkedIn: http://linkedin.com/in/suhanigarg670
 - Email: Suhanigarg5670@gmail.com
 
 ---
